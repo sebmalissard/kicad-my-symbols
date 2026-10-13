@@ -1,0 +1,125 @@
+(footprint "Display oled 0.91"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cf45aaec-60e2-4ae5-b892-37f891291d9e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "display_oled_0.91"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f942b860-ab01-4ac0-a059-03777de377a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b4241dea-3c5c-4cc2-878e-43cb54555df2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3885e584-5b42-4d20-b20c-06d97b479fb8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -19.05 -12.7)
+		(end 19.05 0.029313)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1e88d2cc-ede2-4fc1-8eee-546e0261f9cd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e7d56758-3942-4b6e-8588-adac581b1a56")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at -17.78 -2.54)
+		(size 2.54 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5c9b5c13-375b-4f4a-b126-9a9131a1662d")
+	)
+	(pad "2" thru_hole oval
+		(at -17.78 -5.08)
+		(size 2.54 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "adf358a2-7d15-40b4-bfe2-301ecb1c5e57")
+	)
+	(pad "3" thru_hole oval
+		(at -17.78 -7.62)
+		(size 2.54 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f547009d-9044-4d25-9981-f6e03c4751eb")
+	)
+	(pad "4" thru_hole oval
+		(at -17.78 -10.16)
+		(size 2.54 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5e487f2b-0b7e-46e9-9428-91d7a7e41d9c")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_MY_LIBS_DIR}/packages3D/Module.3dshapes/oled_sdd1306_128x32_w_pin.step"
+		(offset
+			(xyz 5.35 38.3 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
